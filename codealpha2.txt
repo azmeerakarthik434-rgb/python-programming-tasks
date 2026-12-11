@@ -1,0 +1,10 @@
+STOCK PORTFOLIO TRACKER
+========================
+
+Stock Name: GOOGL
+Stock Price: $140
+Quantity: 40
+Investment Value: $5600
+
+------------------------
+Total Investment: $5600
